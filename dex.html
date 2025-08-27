@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="app.css" />
+    <title>Resume — Zamin</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="toolbar">
+        <button class="btn" id="themeToggle" aria-label="Toggle dark mode">
+          🌗 Theme
+        </button>
+        <button class="btn" onclick="window.print()" aria-label="Download PDF">
+          ⬇️ Save as PDF
+        </button>
+      </div>
+
+      <div class="sheet">
+        <header class="header">
+          <div>
+            <h1 class="title">Zamin Ali</h1>
+            <div class="subtitle">
+              Front-End Developer • HTML/CSS • Responsive UI
+            </div>
+          </div>
+          <div class="contact">
+            <div>📍 Pakistan</div>
+            <a href="mailto:zaminaliabro476@gmail.com"
+              >zaminaliabro476@gmail.com</a
+            >
+            <a href="tel:+9203473724608">+92-03473724608</a>
+            <a
+              href="https://github.com/zaminaliabro"
+              target="_blank"
+              rel="noreferrer"
+              >github.com/yourhandle</a
+            >
+            <!-- <a
+              href="https://linkedin.com/in/yourhandle"
+              target="_blank"
+              rel="noreferrer"
+              >linkedin.com/in/yourhandle</a -->
+          </div>
+        </header>
+
+        <div class="divider"></div>
+
+        <div class="grid">
+          <section class="section">
+            <h2>Profile</h2>
+            <div class="card">
+              <p>
+                Passionate front‑end developer specializing in semantic HTML and
+                modern CSS. I build clean, responsive interfaces with
+                accessibility in mind.
+              </p>
+            </div>
+
+            <h2>Experience</h2>
+            <div class="card">
+              <div class="xp-item">
+                <div>
+                  <h3>
+                    Freelance Front‑End Developer
+                    <span class="badge">2023 — Present</span>
+                  </h3>
+                  <div class="meta">Remote</div>
+                  <ul>
+                    <li>
+                      Designed and built responsive landing pages (Flexbox/Grid,
+                      mobile‑first).
+                    </li>
+                    <li>
+                      Created component libraries and utility classes to speed
+                      up builds.
+                    </li>
+                    <li>
+                      Collaborated with clients to iterate on UX and
+                      micro‑interactions.
+                    </li>
+                  </ul>
+                </div>
+                <div class="meta">HTML • CSS • Tailwind • Git</div>
+              </div>
+            </div>
+
+            <h2>Projects</h2>
+            <div class="projects">
+              <article class="project">
+                <strong>Personal Portfolio</strong>
+                <div class="row">
+                  <a href="#" target="_blank" rel="noreferrer">Live</a>
+                  <a href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+                <div class="meta">
+                  Responsive multi‑section site with smooth scrolling and sticky
+                  nav.
+                </div>
+              </article>
+              <article class="project">
+                <strong>Agency Landing Page</strong>
+                <div class="row">
+                  <a href="#" target="_blank" rel="noreferrer">Live</a>
+                  <a href="#" target="_blank" rel="noreferrer">Code</a>
+                </div>
+                <div class="meta">
+                  Hero, feature grid, pricing table, and testimonials with CSS
+                  Grid.
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- RIGHT COLUMN -->
+          <aside class="section">
+            <h2>Skills</h2>
+            <div class="card">
+              <div class="chips">
+                <span class="chip">HTML5</span>
+                <span class="chip">CSS3</span>
+                <span class="chip">Flexbox</span>
+                <span class="chip">CSS Grid</span>
+                <span class="chip">Responsive Design</span>
+                <span class="chip">Tailwind CSS</span>
+                <span class="chip">Bootstrap</span>
+                <span class="chip">Git & GitHub</span>
+                <span class="chip">Basic JS</span>
+                <!-- <span class="chip">Accessibility</span> -->
+              </div>
+            </div>
+
+            <h2>Education</h2>
+            <div class="card">
+              <div class="xp-item">
+                <div>
+                  <h3>softer Engineering</h3>
+                  <div class="meta">matick pass</div>
+                </div>
+              </div>
+            </div>
+
+            <h2>Certificates</h2>
+            <div class="card">
+              <ul>
+                <li>Responsive Web Design — FreeCodeCamp</li>
+                <li>HTML & CSS — Coursera</li>
+              </ul>
+            </div>
+
+            <h2>Contact</h2>
+            <div class="card">
+              <div>Email: zaminaliabro476@gmail.com</div>
+              <div>Phone: +92-03473724608</div>
+              <div>Location: nazmabad</div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="foot">One‑page resume • Toggle theme • Print to PDF</div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,268 @@
+/* ====== CSS RESET ====== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* ====== THEME ====== */
+:root {
+  --bg: #0b0c10;
+  --card: #111217;
+  --text: #e8e8ea;
+  --muted: #b9bcc6;
+  --accent: #4f8cff;
+  --chip-bg: #1a1c24;
+  --border: #242531;
+  --link: #8ab4ff;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+/* Light by default, toggled to dark with [data-theme="dark"] */
+:root:not([data-theme="dark"]) {
+  --bg: #f7f8fb;
+  --card: #ffffff;
+  --text: #121212;
+  --muted: #4a4d57;
+  --accent: #0b72ff;
+  --chip-bg: #f0f3f9;
+  --border: #e7eaf0;
+  --link: #0a66c2;
+  --shadow: 0 8px 24px rgba(16, 24, 40, 0.08);
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding: 12px 0;
+  backdrop-filter: blur(6px);
+}
+.btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  font-weight: 600;
+}
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.sheet {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+/* Header */
+.header {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+  align-items: center;
+}
+.title {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.1;
+  margin: 0;
+}
+.subtitle {
+  color: var(--muted);
+  font-size: 16px;
+  margin-top: 6px;
+}
+.contact {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  justify-items: end;
+}
+.contact a {
+  color: var(--link);
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 20px 0;
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+@media (min-width: 860px) {
+  .grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 22px;
+  }
+}
+
+.section h2 {
+  font-size: 16px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 4px 0 14px;
+}
+
+/* Cards */
+.card {
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 18px;
+  background: transparent;
+}
+
+.xp-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+.xp-item h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.xp-item .meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+.xp-item ul {
+  margin: 10px 0 0 18px;
+  padding: 0;
+}
+.xp-item li {
+  margin-bottom: 8px;
+}
+
+/* Chips */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  font-size: 13px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  border: 1px solid var(--border);
+}
+
+/* Project cards */
+.projects {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 600px) {
+  .projects {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.project {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+}
+.project a {
+  color: var(--link);
+  text-decoration: none;
+}
+.project a:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--chip-bg);
+  margin-left: 8px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Footer note */
+.foot {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* PRINT STYLES — optimized for A4 */
+@media print {
+  :root {
+    --bg: #ffffff;
+    --card: #ffffff;
+    --text: #000;
+    --muted: #444;
+    --border: #ccc;
+  }
+  body {
+    background: #fff;
+  }
+  .toolbar {
+    display: none !important;
+  }
+  .page {
+    margin: 0 auto;
+    padding: 0;
+  }
+  .sheet {
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 0;
+  }
+  .divider {
+    margin: 10px 0;
+  }
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+}
